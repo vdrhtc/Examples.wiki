@@ -9,6 +9,8 @@ To improve the performance on an **Intel** machine, one can build numpy with Int
 
 > As of QuTiP 3.2, the direct and power methods can take advantage of the Intel Pardiso LU solver in the Intel Math Kernel library that comes with the Anacoda (2.5+) and Intel Python distributions. This gives a substantial increase in performance compared with the standard SuperLU method used by SciPy. To verify that QuTiP can find the necessary libraries, one can check for INTEL MKL Ext: True in the QuTiP about box (qutip.about).
 
+Numpy can be installed with MKL support automatically via ```pip instal intel-numpy```.
+
 #### UMFpack
 
 To force scipy use the umfpack, one should install the scikits.umfpack package and restart the Python interpreter. To check whether scipy recognizes it, one can use the following code (I would recommend checking it before and after the restart):
